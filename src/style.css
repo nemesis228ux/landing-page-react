@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body{
+  background-color: #000300;
+}
+
+/* html, body, #root{
+  height: 100%;
+} */
+
